@@ -1,5 +1,7 @@
 # Universal Hook Test Harness for Claude Code
 
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/github/license/VoxCore84/claude-code-hook-tester) ![GitHub release](https://img.shields.io/github/v/release/VoxCore84/claude-code-hook-tester)
+
 **Test your Claude Code hooks offline, before they break a real session.**
 
 ## The Problem
