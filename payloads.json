@@ -1,0 +1,80 @@
+{
+  "_comment": "Custom mock payloads for Claude Code hook testing. These are merged on top of built-in defaults. Delete any event you want to use the default payload for.",
+
+  "PreToolUse": {
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "echo hello"
+    },
+    "session_id": "test-session-000"
+  },
+
+  "PostToolUse": {
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Edit",
+    "tool_input": {
+      "file_path": "/tmp/test-hook-harness.txt",
+      "old_string": "foo",
+      "new_string": "bar"
+    },
+    "tool_response": {
+      "success": true
+    },
+    "session_id": "test-session-000"
+  },
+
+  "PostToolUseFailure": {
+    "hook_event_name": "PostToolUseFailure",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "false"
+    },
+    "error": {
+      "message": "Command failed with exit code 1"
+    },
+    "session_id": "test-session-000"
+  },
+
+  "UserPromptSubmit": {
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "Fix the rendering bug in Player.cpp",
+    "session_id": "test-session-000"
+  },
+
+  "PreCompact": {
+    "hook_event_name": "PreCompact",
+    "trigger": "auto",
+    "session_id": "test-session-000"
+  },
+
+  "SessionStart": {
+    "hook_event_name": "SessionStart",
+    "source": "compact",
+    "session_id": "test-session-000"
+  },
+
+  "Stop": {
+    "hook_event_name": "Stop",
+    "stop_reason": "end_turn",
+    "transcript_suffix": "That should do it.",
+    "session_id": "test-session-000"
+  },
+
+  "Notification": {
+    "hook_event_name": "Notification",
+    "message": "Waiting for input",
+    "session_id": "test-session-000"
+  },
+
+  "SubagentStop": {
+    "hook_event_name": "SubagentStop",
+    "session_id": "test-session-000"
+  },
+
+  "SessionEnd": {
+    "hook_event_name": "SessionEnd",
+    "session_id": "test-session-000",
+    "reason": "exit"
+  }
+}
