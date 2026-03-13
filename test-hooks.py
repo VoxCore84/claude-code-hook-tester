@@ -16,8 +16,8 @@ Usage:
     python test-hooks.py --verbose               # show stdout/stderr from each hook
 
 Exit codes:
-    0 — all hooks passed
-    1 — one or more hooks failed
+    0 -- all hooks passed
+    1 -- one or more hooks failed
 """
 
 import argparse
@@ -63,7 +63,7 @@ DEFAULT_PAYLOADS: dict[str, dict[str, Any]] = {
     },
     "UserPromptSubmit": {
         "hook_event_name": "UserPromptSubmit",
-        "prompt": "Fix the rendering bug in Player.cpp",
+        "prompt": "Fix the login validation bug in auth.py",
         "session_id": "test-session-000",
     },
     "PreCompact": {
@@ -188,7 +188,7 @@ def bold(text: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Settings file parsing — extract script-to-event mapping
+# Settings file parsing -- extract script-to-event mapping
 # ---------------------------------------------------------------------------
 
 def parse_settings_file(settings_path: Path) -> dict[str, list[str]]:
